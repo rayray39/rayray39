@@ -19,15 +19,15 @@ Track and analyze hydration levels for your favourite drinks using Hydrate, visi
 ---
 I'm comfortable working with,  
 
-![My Skills](https://go-skill-icons.vercel.app/api/icons?i=langchain,ollama,huggingface,js,ts,react,express,python,django,postgresql,elasticsearch,java,matlab,ubuntu,bash)
+[![My Skills](https://skillicons.dev/icons?i=py,elasticsearch,postgres,docker,js,ts,react,express,ubuntu&theme=dark)](https://skillicons.dev)  
 
 I'm currently learning,
 
-[![My Skills](https://skillicons.dev/icons?i=nextjs,tailwind,cs,dotnet,nodejs&theme=dark)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=nextjs,c,supabase&theme=dark)](https://skillicons.dev)
 
 The tools I use include,
 
-[![My Skills](https://skillicons.dev/icons?i=vscode,docker,latex,vite,vercel,npm&theme=dark)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=vscode,vim,git&theme=dark)](https://skillicons.dev)
 
 <!---
 rayray39/rayray39 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
